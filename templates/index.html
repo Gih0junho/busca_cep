@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar CEP</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Buscar CEP</h1>
+
+        <div class="search-box">
+            <input type="text" id="cep" placeholder="Digite o CEP">
+            <input type="text" id="numero" placeholder="Número (opcional)">
+
+            <!-- BOTÃO COM LOADING -->
+            <button id="buscarBtn">
+                <span id="btnText">Buscar</span>
+                <span id="loader" style="display:none;">🔄</span>
+            </button>
+        </div>
+
+        <!-- MENSAGEM DE ERRO -->
+        <p id="erroMsg" class="hidden"></p>
+
+        <!-- RESULTADO -->
+        <div id="resultado" class="resultado"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

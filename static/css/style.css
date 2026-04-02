@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a5acd, #836fff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 0.5s ease;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUTS */
+.search-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #6a5acd;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.3);
+}
+
+/* BOTÃO */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #6a5acd;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+button:hover {
+    background: #5a4bcf;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* LOADER */
+#loader {
+    font-size: 14px;
+    animation: spin 1s linear infinite;
+}
+
+/* RESULTADO */
+.resultado {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.resultado p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* CARD */
+.card {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* ERRO */
+#erroMsg {
+    color: #ff4d4d;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* UTIL */
+.hidden {
+    display: none;
+}
+
+/* ANIMAÇÕES */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
